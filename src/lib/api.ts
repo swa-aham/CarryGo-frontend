@@ -32,6 +32,6 @@ export function getErrorMessage(error: unknown): string {
   if (data?.message) return data.message
   if (error.response?.status === 403) return 'You do not have permission to do that.'
   if (error.response?.status === 503) return 'Image uploads are unavailable until Cloudinary is configured.'
-  if (!error.response) return 'Cannot reach CarryGo right now. Check that the backend is running.'
+  if (!error.response) return 'Could not reach CarryGo. Check VITE_API_BASE_URL, backend availability, and whether the backend allows this site in CORS settings.'
   return 'The request could not be completed. Please try again.'
 }
