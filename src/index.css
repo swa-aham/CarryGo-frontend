@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #fbfaf7;
+  --color-ink: #242720;
+  --color-ink-muted: #77786f;
+  --color-line: #e8e5de;
+  --color-coral-300: #ffb39e;
+  --color-coral-500: #ec684b;
+  --color-coral-600: #d9563a;
+  --color-coral-700: #b9432b;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: #242720;
+  background: #fbfaf7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea, select { font: inherit; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; }
+.field-control {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid #e8e5de;
+  border-radius: 12px;
+  background: #fff;
+  padding: 11px 13px;
+  color: #242720;
+  font-size: 14px;
+  font-weight: 500;
+  outline: none;
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+.field-control:focus {
+  border-color: #ec684b;
+  box-shadow: 0 0 0 3px rgb(236 104 75 / 12%);
+}
+.field-control::placeholder { color: #a4a39c; }
+textarea.field-control { min-height: 108px; }
